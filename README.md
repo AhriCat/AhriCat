@@ -133,15 +133,20 @@
 **Research Domains**
 
 ```
-    Transformers        ████████████████████████████████████  Expert
-🎯 Reinforcement Learning ████████████████████████████████████ Expert
-🕸️  Hypergraphs         ███████████████████████████████████  Expert  
-
-🔊 Multimodal Fusion     ███████████████████████████  Expert
-🎮 Game AI / Simulators  ██████████████████████████░░  Expert
-🧬 Meta-Learning (MAML)  ██████████████████████░░░░░░  Advanced
-📐 Physics (MuJoCo)      ████████████████████████░░░░  Advanced
-🧠  Biology inspired     ████████████████████████████  Expert
+🤖 RAG/VectorDB            ████████████████████████████████████  Expert
+🤖 Transformers            ████████████████████████████████████  Expert
+🤖 MOE                     ████████████████████████████████████  Expert
+🤖 Transformers            ████████████████████████████████████  Expert
+🎯 Reinforcement Learning  ████████████████████████████████████  Expert
+🕸️ Hypergraphs             ██████████████████████████████████░░  Expert
+🌐 Web Development         ████████████████████████████████████  Expert
+🗄️ Database Management     ██████████████████░░░░░░░░░░░░░░░░░░  Intermediate
+🎨 Game Design             ████████████████████████████████████  Expert
+🔊 Multimodal Fusion       ████████████████████████████████████  Expert
+🎮 Game AI / Simulators    ██████████████████████████████████░░  Expert
+🧬 Meta-Learning           ████████████████████████████░░░░░░░░  Advanced
+📐 Physics                 ████████████████████████████████░░░░  Advanced
+🧠 Biology-Inspired AI     ████████████████████████████████████  Expert
 ```
 
 </div>
