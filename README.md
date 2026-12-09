@@ -140,12 +140,12 @@
 🎯 Reinforcement Learning  ████████████████████████████████████  Expert
 🕸️ Hypergraphs             ██████████████████████████████████░░  Expert
 🌐 Web Development         ████████████████████████████████████  Expert
-    🗄️ Database Management     ██████████████████░░░░░░░░░░░░░░░░░░  Intermediate
+     🗄️ Database Management     ██████████████████░░░░░░░░░░░░░░░░░░  Intermediate
 🎨 Game Design             ████████████████████████████████████  Expert
 🔊 Multimodal Fusion       ████████████████████████████████████  Expert
 🎮 Game AI / Simulators    ██████████████████████████████████░░  Expert
-🧬 Meta-Learning           ████████████████████████████░░░░░░░░  Advanced
-📐 Physics                 ████████████████████████████████░░░░  Advanced
+ 🧬 Meta-Learning           ████████████████████████████░░░░░░░░  Advanced
+ 📐 Physics                 ████████████████████████████████░░░░  Advanced
 🧠 Biology-Inspired AI     ████████████████████████████████████  Expert
 ```
 
