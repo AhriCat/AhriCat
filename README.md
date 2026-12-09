@@ -95,14 +95,14 @@
 
 ### 🏆 `Achievement Unlocked`
 
-<img src="https://github-profile-trophy.vercel.app/?username=AhriCat&theme=discord&no-frame=true&no-bg=true&margin-w=15&row=2&column=4" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy-liard-delta.vercel.app/?username=AhriCat&theme=discord&no-frame=true&no-bg=true&margin-w=15&margin-h=15&row=2&column=4" alt="GitHub Trophies" width="100%" />
 
 <br>
 
 ### 📊 `System Metrics`
 
 <img src="https://github-readme-stats.vercel.app/api?username=AhriCat&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff00ff&icon_color=00f3ff&text_color=c9d1d9&ring_color=39ff14" alt="GitHub Stats" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AhriCat&theme=radical&hide_border=true&background=0d1117&ring=39ff14&fire=ff00ff&currStreakLabel=00f3ff" alt="GitHub Streak" width="49%" />
+<img src="https://streak-stats.demolab.com/?user=AhriCat&theme=radical&hide_border=true&background=0d1117&ring=39ff14&fire=ff00ff&currStreakLabel=00f3ff" alt="GitHub Streak" width="49%" />
 
 <br><br>
 
