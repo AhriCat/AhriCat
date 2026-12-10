@@ -139,7 +139,7 @@
 </div>
 
 ```yaml
-operation: ONI²-Ensemble-Training -> videos released weekly if not daily on Patreon
+operation: ONI²-Ensemble-Training -> videos released on irregular schedule, patreon is currently down, our media manager stepped down. 
 status:     🔴 LIVE — PROPRIETARY
 modules:    many active nodes
 paths:      2,000,000+ chained connections
