@@ -187,12 +187,12 @@ ethical_mandate: "Teach it why *NOT* to be evil from the get"
 
 <br><br>
 <div align="center">
-```diff
+
 + ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ +
-+   "99% of problems are resultant from miscommunication."      +
-+                                    — Ahri Steele                                +
++   "99% of problems are resultant from miscommunication."                       +
++                                    — Ahri Steele                               +
 + ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ +
-```
+
 </div>
 
 <br>
