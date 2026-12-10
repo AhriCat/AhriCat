@@ -112,7 +112,7 @@
   🤖 Robotics                ████████████████████████████░░░░░░░░  Advanced
 🤖 MOE                     ████████████████████████████████████  Expert
 🤖 Transformers            ████████████████████████████████████  Expert
-🎯 Reinforcement Learning  ████████████████████████████████████  Expert
+🎯 Reinforcement Learning  ████████████████████████████░░░░░░░░   Advanced
 🕸️ Hypergraphs             ██████████████████████████████████░░  Expert
 🌐 Web Development         ████████████████████████████████████  Expert
       🗄️ Database Management     ██████████████████░░░░░░░░░░░░░░░░░░  Intermediate
