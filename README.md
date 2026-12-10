@@ -186,13 +186,14 @@ ethical_mandate: "Teach it why *NOT* to be evil from the get"
 [![X/Twitter](https://img.shields.io/badge/Follow-@ahristeez-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117)](https://x.com/AhriSteezy)
 
 <br><br>
-
+<div align="center">
 ```diff
 + ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ +
 +   "99% of problems are resultant from miscommunication."      +
 +                                    — Ahri Steele                                +
 + ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ +
 ```
+</div>
 
 <br>
 
